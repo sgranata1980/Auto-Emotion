@@ -16,6 +16,14 @@ Niemals die kupfer-/bronzefarbene Variante (`logo-full.png`) oder andere
 eingefärbte Varianten verwenden, auch nicht wenn sie farblich besser zu
 einer Szene (z. B. Neon-/Synthwave-Looks) passen würde.
 
+## Weihnachtssingen-Sponsoring (20.12.2026)
+
+Bei jedem Instagram-Inhalt zum Sponsoring des Events "Weihnachtssingen"
+(Veranstalter: `@eab_events_am_berg`) immer den Veranstalter markieren:
+- Feed-Posts/Reels: `@eab_events_am_berg` in der Caption erwähnen.
+- Stories (zeigen keine Caption): zusätzlich als sichtbaren Tag/Pill direkt
+  im Bild/Video einbauen.
+
 ## Bildformat bei Instagram Reels und Stories (goldene Regel)
 
 Reels und Stories müssen immer im korrekten, für das Format vorgesehenen
