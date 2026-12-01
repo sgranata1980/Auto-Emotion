@@ -1,5 +1,34 @@
 # Projektregeln für Auto Emotion
 
+## Creative Direction V1.0 (verbindlich, vor jeder Grafik lesen)
+
+Vollständiger Design-Standard von Momenti Studio: `docs/creative-direction.md`.
+Vor jedem neuen Gestaltungsauftrag (Social Media, Anzeigen, Website,
+Print) lesen und befolgen. Kernpunkte:
+
+- Agentur-Niveau statt Social-Media-Template: in Kampagnen denken, nicht
+  in austauschbaren Vorlagen.
+- Fahrzeuge technisch/optisch korrekt zum echten Modell, keine
+  verfälschten Logos/Karosseriedetails.
+- Bei Personen Gesicht/Identität/Anatomie unverändert lassen, nach
+  Möglichkeit Originalfotos als eigene Bildebene verwenden.
+- Typografie ist Teil der Komposition, nicht nachträglich aufgeklebt.
+- **Bildproduktion primär über hochwertige Bildgenerierung/-bearbeitung
+  (Artlist, Kling AI, Adobe-Tools), nicht per improvisierter HTML-/SVG-/
+  Python-Grafik.** HTML/CSS-Rendering (Playwright) nur noch für reine
+  Textebenen/Layout über bereits fertigen Bildmotiven, nicht als Ersatz
+  für die eigentliche Bildproduktion.
+- Verbotene Muster: Canva-Ästhetik, generische Badges/Icons, billige
+  Stockfoto-/HDR-Optik, unnötige Dekoration (siehe Abschnitt 09 in
+  `docs/creative-direction.md`).
+- Vor jeder Präsentation Selbstbewertung nach den 10 Kriterien aus
+  Abschnitt 13 (Markenidentität, Bildqualität, Typografie, Komposition,
+  Emotionalität, Informationshierarchie, Authentizität, Originalität,
+  technische Korrektheit, Werbewirkung) – bei Schwächen vor Freigabe
+  überarbeiten.
+- Referenz-Qualitätsniveau für Events: das freigegebene
+  Weihnachtssingen-Poster (siehe Abschnitt 12 in `docs/creative-direction.md`).
+
 ## Fahrzeuge in generierten Bildern
 
 Wenn Fahrzeuge für diese Website generiert werden (Fotos, Prompts für
