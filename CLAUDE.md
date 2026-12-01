@@ -36,6 +36,16 @@ Bildgeneratoren, Illustrationen), immer eine der drei echten Marken
 verwenden, die Auto Emotion tatsächlich verkauft: **Seat, Cupra oder
 Nissan**. Keine generischen oder anderen Marken-Fahrzeuge.
 
+### Ausnahme: Weihnachtssingen-Bühne (Nissan-Exklusivität)
+
+Nissan zahlt 7.000€ WKZ für exklusive Fahrzeugpräsenz auf der
+Weihnachtssingen-Bühne (Open-Air-Bühne im Plutos Stadion am Bieberer
+Berg). Auf dieser Bühne (und in jeder Grafik/jedem Video, das diese
+Bühne zeigt) darf **ausschließlich Nissan** zu sehen sein – kein Cupra,
+kein Seat, auch nicht zusätzlich neben einem Nissan. Bei jeder neuen
+Grafik zu diesem Event vor Freigabe prüfen, dass kein anderes
+Fahrzeug-Branding auf der Bühne sichtbar ist.
+
 ## Logo-Farbe
 
 Das Auto-Emotion-Logo wird in generierten Bildern und Videos (Social
