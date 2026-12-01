@@ -24,6 +24,17 @@ Bei jedem Instagram-Inhalt zum Sponsoring des Events "Weihnachtssingen"
 - Stories (zeigen keine Caption): zusätzlich als sichtbaren Tag/Pill direkt
   im Bild/Video einbauen.
 
+## Cross-Posting Facebook & TikTok
+
+Ab sofort wird jeder Instagram-Beitrag für Auto Emotion auch auf Facebook
+und TikTok veröffentlicht (beide Kanäle sind in Metricool unter
+"Autoemotion Offenbach" bereits verbunden):
+- Feed-Posts und Reels: zusätzlich als `facebook`- und `tiktok`-Provider
+  im selben Metricool-Post anlegen.
+- Instagram Stories: zusätzlich als `facebook`-Story anlegen (Facebook hat
+  ein eigenes Story-Format). TikTok hat kein vergleichbares Story-Format –
+  dort nur Feed-Posts/Reels spiegeln, keine Stories.
+
 ## Bildformat bei Instagram Reels und Stories (goldene Regel)
 
 Reels und Stories müssen immer im korrekten, für das Format vorgesehenen
